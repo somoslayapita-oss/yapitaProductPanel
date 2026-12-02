@@ -8,6 +8,7 @@ export interface Business {
   contactPhone: string | null;
   status: 'draft' | 'active' | 'suspended' | 'archived';
   brandColor: string | null;
+  logoUrl: string | null;
   category: BusinessCategory | null;
   owner: {
     fullName: string;
@@ -28,6 +29,11 @@ export interface BusinessCategory {
   name: string;
 }
 
+export interface Department {
+  code: string;
+  name: string;
+}
+
 export interface CreateBusinessInput {
   displayName: string;
   legalName: string;
@@ -42,5 +48,5 @@ export interface CreateBusinessInput {
   locationName: string;
   addressLine: string;
   city: string;
-  department: string;
+  departmentCode: string;
 }
